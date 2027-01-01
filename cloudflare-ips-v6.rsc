@@ -1,4 +1,4 @@
-# Generated on Thu Dec 31 00:46:15 2026 UTC
+# Generated on Fri Jan  1 01:03:42 2027 UTC
 /ipv6 firewall address-list
 add list=cloudflare-ips-v6 address=2400:cb00::/32
 add list=cloudflare-ips-v6 address=2606:4700::/32
